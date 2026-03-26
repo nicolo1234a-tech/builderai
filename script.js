@@ -19,7 +19,11 @@ Features Generated:
 * Escape tunnel  
 * Anti-Xray camouflage  
 
+<br><br>
+
+<a href="schematics/base.schem" download>
 <button>Download Schematic</button>
+</a>
 
 `;
 
