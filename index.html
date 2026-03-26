@@ -1,80 +1,26 @@
 <!DOCTYPE html>
 <html>
+
 <head>
 <title>AntiMetaMC Builder AI</title>
-
-<style>
-
-body{
-background:#0f172a;
-color:white;
-font-family:Arial;
-text-align:center;
-padding:40px;
-}
-
-textarea{
-width:500px;
-height:150px;
-border-radius:10px;
-padding:10px;
-}
-
-button{
-padding:12px 25px;
-font-size:18px;
-background:#22c55e;
-border:none;
-border-radius:10px;
-cursor:pointer;
-}
-
-#result{
-margin-top:30px;
-}
-
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
 <h1>AntiMetaMC Builder AI</h1>
-
 <p>Generate Minecraft bases with AI</p>
 
 <textarea id="prompt" placeholder="Describe your base..."></textarea>
 
-<br><br>
+<br>
 
 <button onclick="generate()">Generate Base</button>
 
 <div id="result"></div>
 
-<script>
-
-function generate(){
-
-let prompt = document.getElementById("prompt").value;
-
-document.getElementById("result").innerHTML = `
-<h2>Generated Base</h2>
-
-Features:
-
-* Hidden entrance  
-* Redstone security  
-* Central hub  
-* Vault room  
-* Farm area  
-* Mega storage  
-* Anti-Xray camouflage
-
-Download schematic soon...
-`;
-
-}
-
-</script>
+<script src="script.js"></script>
 
 </body>
+
 </html>
